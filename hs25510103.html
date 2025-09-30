@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Randeniya S.S.— Portfolio</title>
+  <style>
+    body { font-family: system-ui, Arial; max-width:900px; margin:30px auto; line-height:1.5; padding:0 20px; }
+    header { display:flex; justify-content:space-between; align-items:center; }
+    nav a { margin-left:12px; text-decoration:none; }
+    section { margin-top:30px; }
+    .grid { display:grid; gap:12px; grid-template-columns: 1fr 1fr; }
+    img { max-width:100%; height:auto; border-radius:8px; }
+    footer { margin-top:40px; color:#555; font-size:0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Randeniya S.S.</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About me</h2>
+    <div class="grid">
+      <div>
+        <p>I am an undergraduate student passionate about biotechnology and its potential to solve real-world problems. I enjoy exploring innovative solutions through science, teamwork, and creative thinking. My goal is to contribute to meaningful advancements in healthcare, sustainability, or research, while constantly learning and growing as a professional</p>
+        <ul>
+          <li>Completed a diploma in English</li>
+          <li>Skills: HTML, CSS, JavaScript, etc.</li>
+        </ul>
+      </div>
+      <div>
+        <!-- Add your photo file to the repo as "photo.jpg" and update the filename below -->
+        <img src="photo.jpg" alt="Your photo">
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Educational Qualifications</h2>
+    <h3>Secondary education</h3>
+    <p>G / Dharmasoka college -2022-</p>
+    <h3>Higher education</h3>
+    <p>SLIIT - BSc hons in biotechnology - 2025</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <p><b>Portfolio Website</b> — A responsive personal website built with HTML and CSS. <a href="https://shakyaSR.github.io/">View</a></p>
+<p><b>Weather App</b> — A simple weather forecast app using APIs. <a href="https://github.com/shakyaSR/weather-app">GitHub Repo</a></p>
+  </section>
+
+  <section id="resume">
+    <h2>Resume</h2>
+    <!-- Upload resume.pdf to the repo, then this link will download it -->
+    <p><a href="resume.pdf" download>Download my resume (PDF)</a></p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact details</h2>
+    <p>Email: your.email@example.com</p>
+  </section>
+
+  <footer>
+    &copy; <span id="year"></span> Your Name. Hosted with ❤ on GitHub Pages.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
